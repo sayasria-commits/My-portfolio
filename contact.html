@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Contact Sayasri P about internship opportunities, collaboration, or technology projects.">
+    <meta name="theme-color" content="#f6f5f0">
+    <title>Contact | Sayasri P</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <a class="wordmark" href="index.html" aria-label="Sayasri P, home">SP<span>.</span></a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <section class="page-width page-hero contact-hero" aria-labelledby="page-title">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Start a conversation</p>
+        <h1 id="page-title">Let’s make something <span class="serif-accent">meaningful.</span></h1>
+        <p class="page-lede">I’m interested in internship opportunities, thoughtful collaboration, and projects that put technology to good use.</p>
+      </section>
+
+      <section class="page-width contact-layout" aria-label="Contact Sayasri">
+        <aside class="contact-aside" aria-labelledby="contact-note-title">
+          <p class="eyebrow">A note</p>
+          <h2 id="contact-note-title">Good things start with a <span class="serif-accent">hello.</span></h2>
+          <p>Share a little about what you have in mind. I’m always glad to learn about new ideas and opportunities.</p>
+          <div class="contact-aside-mark" aria-hidden="true">SP<span>.</span></div>
+        </aside>
+
+        <div class="form-panel">
+          <h2>Send a message</h2>
+          <p class="form-intro">All fields marked <span aria-hidden="true">*</span> are required.</p>
+          <form id="contact-form">
+            <div class="form-field">
+              <label for="name">Your name <span aria-hidden="true">*</span></label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="form-field">
+              <label for="email">Email address <span aria-hidden="true">*</span></label>
+              <input id="email" name="email" type="email" autocomplete="email" inputmode="email" required>
+            </div>
+            <div class="form-field">
+              <label for="subject">What’s this about?</label>
+              <select id="subject" name="subject">
+                <option value="">Choose a topic (optional)</option>
+                <option value="Internship opportunity">Internship opportunity</option>
+                <option value="Project collaboration">Project collaboration</option>
+                <option value="Other">Something else</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="message">Your message <span aria-hidden="true">*</span></label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="button button-dark form-submit" type="submit">Prepare message <span aria-hidden="true">↗</span></button>
+            <p class="form-note">This portfolio form is a front-end demo and does not send messages yet.</p>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer page-width">
+      <a class="wordmark" href="index.html" aria-label="Sayasri P, back to home">SP<span>.</span></a>
+      <p>Designed with care by Sayasri P.</p>
+      <a class="footer-top" href="#main-content">Back to top <span aria-hidden="true">↑</span></a>
+    </footer>
+  </body>
+</html>
